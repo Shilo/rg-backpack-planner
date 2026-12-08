@@ -10,7 +10,7 @@
     import { activeTabs } from "../techCrystalStore";
     import { showToast } from "../toast";
     import { openModal } from "../modalStore";
-    import { t, formatNumber } from "svelte-whisper";
+    import { t, formatNumber } from "svelte-whisper/svelte";
     import { TechCrystalIcon } from "../customIcons";
     import { getDisplayPresetName } from "../i18n";
     import { truncateText, toTitleCase } from "../stringUtil";

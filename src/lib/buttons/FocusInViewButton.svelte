@@ -2,7 +2,7 @@
     import { CubeFocusIcon } from "phosphor-svelte";
     import Button from "../Button.svelte";
     import type { TreeViewState } from "../Tree.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
 
     export let onFocusInView: (() => void) | null = null;
     export let onPress: (() => void) | null = null;

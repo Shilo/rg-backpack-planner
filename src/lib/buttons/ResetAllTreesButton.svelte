@@ -5,7 +5,7 @@
     import { openModal } from "../modalStore";
     import { sumLevels } from "../treeLevelsStore";
     import type { LevelsByIndex } from "../../types/tree";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
 
     export let onResetAll: (() => void) | null = null;
     export let levelsByTree: LevelsByIndex[] | null = null;

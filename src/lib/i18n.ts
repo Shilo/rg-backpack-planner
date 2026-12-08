@@ -1,4 +1,4 @@
-import { init, registerLoader, t, type Translate } from "svelte-whisper";
+import { init, registerLoader, t, type Translate } from "svelte-whisper/svelte";
 import { prefixKey } from "./storage";
 
 export const FALLBACK_LOCALE = "en";

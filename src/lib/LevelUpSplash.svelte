@@ -1,6 +1,6 @@
 <script lang="ts">
     import { onMount } from "svelte";
-    import { formatNumber } from "svelte-whisper";
+    import { formatNumber } from "svelte-whisper/svelte";
 
     export let x: number;
     export let y: number;

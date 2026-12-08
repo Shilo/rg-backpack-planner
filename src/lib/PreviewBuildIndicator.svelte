@@ -10,7 +10,7 @@
     import CompareBuildsMenu from "./compare/CompareBuildsMenu.svelte";
     import { portal } from "./portal";
     import { truncateText } from "./stringUtil";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
 
     let buttonElement: HTMLButtonElement | null = null;
     let menuOpen = false;

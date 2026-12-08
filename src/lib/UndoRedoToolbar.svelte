@@ -11,7 +11,7 @@
     import { openResetTreeChoicesModal } from "./resetTreeModal";
     import { getTreeIcon } from "./customIcons";
     import { sumLevels, type TreeBranchKey } from "./treeLevelsStore";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import { getKeyboardActionLabel } from "./input";
 
     export let onUndo: ((activeTreeIndex: number) => void) | null = null;

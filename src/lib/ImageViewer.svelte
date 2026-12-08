@@ -1,6 +1,6 @@
 <script lang="ts">
     import { onDestroy } from "svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import {
         clampImageViewerOffsets,
         computeImageViewerFitTransform,

@@ -23,7 +23,7 @@
     import { treeLevels } from "../treeLevelsStore";
     import type { TreeViewState } from "../Tree.svelte";
     import type { SettingsPageId } from "./SideMenuSettingsPage.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
 
     export let activeTreeName = "";
     export let activeTreeIndex = 0;

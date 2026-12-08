@@ -1,6 +1,6 @@
 <script lang="ts">
     import type { Component } from "svelte";
-    import { t, formatNumber } from "svelte-whisper";
+    import { t, formatNumber } from "svelte-whisper/svelte";
     import { TextTIcon } from "phosphor-svelte";
     import SliderSetting from "./SliderSetting.svelte";
     import {

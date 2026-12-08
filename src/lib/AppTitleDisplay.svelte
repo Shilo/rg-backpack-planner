@@ -1,7 +1,7 @@
 <script lang="ts">
     import { onMount } from "svelte";
     import Button from "./Button.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import { getCurrentVersion } from "./latestUsedVersionStore";
     import { onboardingSeen } from "./onboarding/onboardingStore";
     import { activePresetName } from "./buildPresetsStore";

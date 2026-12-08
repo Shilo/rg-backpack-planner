@@ -10,7 +10,7 @@
     } from "../fullscreen";
     import { showToast } from "../toast";
     import ToggleSwitch from "../ToggleSwitch.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import { getKeyboardActionLabel } from "../input";
 
     export let iconButton = false;

@@ -22,7 +22,7 @@
     import type { LevelsByIndex } from "../types/tree";
     import { triggerHaptic } from "./hapticsStore";
     import { showToast } from "./toast";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import {
         getInputLabel,
         getKeyboardActionLabel,

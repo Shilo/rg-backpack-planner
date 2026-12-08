@@ -27,7 +27,7 @@
     import { darkMode } from "../darkModeStore";
     import { colorblindTreeColors } from "../colorblindTreeColorsStore";
     import { uppercaseText } from "../uppercaseTextStore";
-    import { t, locale, formatNumber } from "svelte-whisper";
+    import { t, locale, formatNumber } from "svelte-whisper/svelte";
 
     export let onBack: (() => void) | null = null;
 

@@ -1,5 +1,5 @@
 import { get } from "svelte/store";
-import { t, formatNumber, formatPercent } from "svelte-whisper";
+import { t, formatNumber, formatPercent } from "svelte-whisper/svelte";
 import { techCrystalsSpent } from "../techCrystalStore";
 import { treeLevelsTotal } from "../treeLevelsStore";
 import { skillBonuses, SKILL_DISPLAY_ORDER } from "../skillBonusStore";

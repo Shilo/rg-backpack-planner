@@ -3,7 +3,7 @@
     import type { IconWeight } from "phosphor-svelte";
     import { onMount } from "svelte";
     import Button from "../Button.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import { scrollInputVisible } from "../viewportState";
     import { isKeyboardAction } from "../input";
 

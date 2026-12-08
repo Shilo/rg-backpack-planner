@@ -3,7 +3,7 @@
 </script>
 
 <script lang="ts">
-    import { formatNumber, formatPercent, t, locale } from "svelte-whisper";
+    import { formatNumber, formatPercent, t, locale } from "svelte-whisper/svelte";
     import appPackage from "../../../package.json";
     import { shareTextNative } from "../buildData/share";
     import { showToast } from "../toast";

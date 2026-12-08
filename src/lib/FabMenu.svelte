@@ -13,7 +13,7 @@
 
 <script lang="ts">
     import type { Component } from "svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import { triggerHaptic } from "./hapticsStore";
     import { isKeyboardAction } from "./input";
     type FabMenuAction = {

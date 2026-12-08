@@ -16,7 +16,7 @@
         XIcon,
     } from "phosphor-svelte";
     import { TechCrystalIcon } from "../customIcons";
-    import { formatNumber, formatPercent, t } from "svelte-whisper";
+    import { formatNumber, formatPercent, t } from "svelte-whisper/svelte";
     import {
         treeLevelsTotal,
         treeLevelsGuardian,

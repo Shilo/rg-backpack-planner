@@ -2,7 +2,7 @@
     import { showToast } from "./toast";
     import { shareTextNative } from "./buildData/share";
     import appPackage from "../../package.json";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
 
     export let rows: Array<
         [string | { text: string; icon?: any; iconWeight?: string }, string]

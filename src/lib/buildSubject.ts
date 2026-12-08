@@ -1,4 +1,4 @@
-import { t, type Translate } from "svelte-whisper";
+import { t, type Translate } from "svelte-whisper/svelte";
 import { truncateText } from "./stringUtil";
 
 /** Whose build a sentence talks about: the user's own, the previewed one, or a named preset. */

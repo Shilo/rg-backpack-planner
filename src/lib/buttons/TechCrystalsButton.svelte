@@ -1,7 +1,7 @@
 <script lang="ts">
     import { TechCrystalIcon } from "../customIcons";
     import Button from "../Button.svelte";
-    import { formatNumber, t } from "svelte-whisper";
+    import { formatNumber, t } from "svelte-whisper/svelte";
     import { openTechCrystalsOwnedModal } from "../techCrystalModal";
     import { changeOwnedTooltip, type BuildSubject } from "../buildSubject";
     import {

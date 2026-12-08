@@ -3,7 +3,7 @@
     import { TechCrystalIcon } from "./customIcons";
     import { triggerHaptic } from "./hapticsStore";
     import { showToast } from "./toast";
-    import { formatNumber } from "svelte-whisper";
+    import { formatNumber } from "svelte-whisper/svelte";
     import { buildShortcutTooltip } from "./input";
     import { tooltip } from "./tooltip";
 

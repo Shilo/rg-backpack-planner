@@ -3,7 +3,7 @@ import { TechCrystalIcon } from "./customIcons";
 import { openModal } from "./modalStore";
 import { setTechCrystalsOwned, techCrystalsSpent } from "./techCrystalStore";
 import { undoHistory } from "./undoHistoryStore";
-import { t, formatNumber } from "svelte-whisper";
+import { t, formatNumber } from "svelte-whisper/svelte";
 import { ownedModalInput, ownedModalTitle, type BuildSubject } from "./buildSubject";
 
 export function openTechCrystalsOwnedModal(

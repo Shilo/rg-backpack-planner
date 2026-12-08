@@ -1,6 +1,6 @@
 <script lang="ts">
     import { tick } from "svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "svelte-whisper/svelte";
     import SideMenuSection from "../SideMenuSection.svelte";
 
     type InfoEntry = { label: string; value: string };
