@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import type { LevelsByIndex, Node } from "../types/tree";
     import ContextMenu from "./ContextMenu.svelte";
     import type { TreeViewState } from "./Tree.svelte";

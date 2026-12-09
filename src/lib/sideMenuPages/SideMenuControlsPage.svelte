@@ -1,6 +1,6 @@
 <script lang="ts">
     import { onMount } from "svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { InfoIcon, BookOpenTextIcon } from "phosphor-svelte";
     import type { AboutScrollTarget } from "./SideMenuSettingsPage.svelte";
     import Button from "../Button.svelte";

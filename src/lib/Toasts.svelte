@@ -1,7 +1,7 @@
 <script lang="ts">
     import { onDestroy, onMount, tick } from "svelte";
     import { fly } from "svelte/transition";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import {
         dismissToast,
         suppressedExitIds,

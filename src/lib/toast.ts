@@ -1,7 +1,7 @@
 import { writable } from "svelte/store";
 import { truncateText } from "./stringUtil";
 import { DEFAULT_PRESET_NAME } from "./buildPresetsStore";
-import { t } from "svelte-whisper/svelte";
+import { t } from "whisper-i18n/svelte";
 import { getDisplayPresetName } from "./i18n";
 import { sessionGetItem, sessionRemoveItem, sessionSetItem } from "./storage";
 

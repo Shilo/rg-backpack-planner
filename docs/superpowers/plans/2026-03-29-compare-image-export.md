@@ -6,7 +6,7 @@
 
 **Architecture:** Extract `CompareSection`/`CompareRow` types from `CompareTable.svelte` into `compareStats.ts` (enables `.ts`-only imports), add `buildCompareSections()` to eliminate duplication, then add a new `compareImageRenderer.ts` (pure canvas) and `compareImageGenerator.ts` (store reads + orchestration). `withStatsImage()` in `SideMenuStatisticsPage` gets a one-line branch to call the compare generator when comparing.
 
-**Tech Stack:** TypeScript, Svelte 5, `node:assert` tests, HTML Canvas API, `svelte-whisper` formatters.
+**Tech Stack:** TypeScript, Svelte 5, `node:assert` tests, HTML Canvas API, `whisper-i18n` formatters.
 
 ---
 
@@ -507,7 +507,7 @@ Create `src/lib/compare/compareImageRenderer.ts`:
 ```typescript
 import type { CompareSection } from "./compareStats";
 import { getIndicator } from "./compareStats";
-import { formatNumber, formatPercent } from "svelte-whisper";
+import { formatNumber, formatPercent } from "whisper-i18n";
 import { EXPORT_DPR, EXPORT_MIME } from "../buildImageExport/imageFormat";
 
 export type CompareImageData = {
@@ -911,7 +911,7 @@ Create `src/lib/compare/compareImageGenerator.ts`:
 
 ```typescript
 import { get } from "svelte/store";
-import { t } from "svelte-whisper";
+import { t } from "whisper-i18n";
 import { compareState } from "./compareStore";
 import {
     activeTabs,

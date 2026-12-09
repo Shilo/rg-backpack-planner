@@ -9,7 +9,7 @@
     import Button from "../Button.svelte";
     import { triggerHaptic } from "../hapticsStore";
     import type { IconWeight } from "phosphor-svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { scrollInputVisible } from "../viewportState";
     import { evaluateSimpleMath } from "../mathUtil";
     import { isKeyboardAction } from "../input";

@@ -15,7 +15,7 @@
         dismissFocusedTextEntryWithin,
         shouldIgnoreBackdropTapForKeyboardDismiss,
     } from "./useBackdropTextEntryDismiss";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { isKeyboardAction } from "./input";
 
     let lastActiveElement: HTMLElement | null = null;

@@ -6,7 +6,7 @@
         CaretRightIcon,
     } from "phosphor-svelte";
     import { triggerHaptic } from "../hapticsStore";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
 
     export let stepNumber = 1;
     export let stepCount = 1;

@@ -13,7 +13,7 @@
     import { NetworkXIcon } from "phosphor-svelte";
     import type { TreeViewState } from "../Tree.svelte";
     import { tick } from "svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { animationsDisabled } from "../reduceMotionStore";
     import SettingsPage from "./SettingsPage.svelte";
 

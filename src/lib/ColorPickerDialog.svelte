@@ -11,7 +11,7 @@
         shouldIgnoreBackdropTapForKeyboardDismiss,
     } from "./useBackdropTextEntryDismiss";
     import Button from "./Button.svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { isKeyboardAction } from "./input";
 
     export let isOpen = false;

@@ -3,7 +3,7 @@
     import { CaretLeftIcon } from "phosphor-svelte";
     import { triggerHaptic } from "../hapticsStore";
     import Accordion from "../Accordion.svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
 
     export let title: string | undefined = undefined;
     export let onBack: (() => void) | null = null;

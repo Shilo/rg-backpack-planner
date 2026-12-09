@@ -1,7 +1,7 @@
 import { EyeIcon } from "phosphor-svelte";
 import type { Component } from "svelte";
 import { openModal } from "./modalStore";
-import { t } from "svelte-whisper/svelte";
+import { t } from "whisper-i18n/svelte";
 
 export function openLoadBuildModal(onLoaded?: () => void) {
     openModal({

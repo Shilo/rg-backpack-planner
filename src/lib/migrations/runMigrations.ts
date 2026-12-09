@@ -20,7 +20,7 @@ const MIGRATIONS: Migration[] = [
     {
         toVersion: "1.0.4",
         run: () => {
-            // Clear stale auto-persisted locale so svelte-whisper re-detects
+            // Clear stale auto-persisted locale so whisper-i18n re-detects
             // from navigator.languages on next init. Fixes users stuck on "en"
             // despite browser preferring another supported locale (e.g. ja-JP).
             removeItem("locale");

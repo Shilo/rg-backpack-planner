@@ -14,7 +14,7 @@
         isNodePrimaryAction,
     } from "./nodePrimaryActionStore";
     import { triggerHaptic } from "./hapticsStore";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import {
         getInputLabel,
         getKeyboardActionLabel,

@@ -20,7 +20,7 @@
     import { openModal } from "../modalStore";
     import { previewBuildName } from "../previewBuildNameStore";
     import { truncateText } from "../stringUtil";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { getDisplayPresetName } from "../i18n";
 
     export let name: string | undefined = undefined;

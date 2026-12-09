@@ -6,7 +6,7 @@ import {
 } from "../techCrystalStore";
 import { computeSkillBonuses, SKILL_DISPLAY_ORDER } from "../skillBonusStore";
 import { sumLevels } from "../treeLevelsStore";
-import type { Translate } from "svelte-whisper/svelte";
+import type { Translate } from "whisper-i18n/svelte";
 import { getRecommendedBuildForEncoded } from "../buildData/recommended";
 import { getDisplayPresetName } from "../i18n";
 import type { CompareBuild, CompareState } from "./compareStore";

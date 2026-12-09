@@ -2,7 +2,7 @@
     import type { Component } from "svelte";
     import type { IconWeight } from "phosphor-svelte";
     import Button from "../Button.svelte";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
 
     export let title = "";
     export let titleIcon: Component | null = null;

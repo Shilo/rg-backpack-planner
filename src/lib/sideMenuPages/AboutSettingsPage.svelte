@@ -17,7 +17,7 @@
     import AppIcon from "../icons/AppIcon.svelte";
     import { getCurrentVersion } from "../latestUsedVersionStore";
     import { showOnboarding } from "../onboarding/onboardingStore";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
 
     export let onBack: (() => void) | null = null;
     export let onClose: (() => void) | null = null;

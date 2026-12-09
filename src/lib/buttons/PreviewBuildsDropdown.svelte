@@ -10,7 +10,7 @@
     } from "../buildData/url";
     import { showToast } from "../toast";
     import { openLoadBuildModal } from "../loadBuildModal";
-    import { t, formatNumber } from "svelte-whisper/svelte";
+    import { t, formatNumber } from "whisper-i18n/svelte";
     import { TechCrystalIcon } from "../customIcons";
     import { activeTabs } from "../techCrystalStore";
     import { activeBuildName } from "../buildPresetsStore";

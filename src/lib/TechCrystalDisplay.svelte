@@ -4,7 +4,7 @@
     import Button from "./Button.svelte";
     import { openTechCrystalsOwnedModal } from "./techCrystalModal";
     import { techCrystalsSpent, techCrystalsOwned } from "./techCrystalStore";
-    import { formatNumber, t, locale } from "svelte-whisper/svelte";
+    import { formatNumber, t, locale } from "whisper-i18n/svelte";
     import { getKeyboardActionLabel } from "./input";
     import { appTitleVisible } from "./appTitleVisibleStore";
 

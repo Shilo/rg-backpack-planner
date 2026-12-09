@@ -3,7 +3,7 @@
     import Button from "../Button.svelte";
     import ContextMenu from "../ContextMenu.svelte";
     import { portal } from "../portal";
-    import { t, locale, getLocales, detectLocale, localeName, setLocale } from "svelte-whisper/svelte";
+    import { t, locale, getLocales, detectLocale, localeName, setLocale } from "whisper-i18n/svelte";
     import { FALLBACK_LOCALE } from "../i18n";
     import { showToast } from "../toast";
 

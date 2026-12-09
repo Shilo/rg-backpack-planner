@@ -8,7 +8,7 @@
     import { CrownIcon } from "phosphor-svelte";
     import type { Component } from "svelte";
     import { getContext } from "svelte";
-    import { formatNumber, t } from "svelte-whisper/svelte";
+    import { formatNumber, t } from "whisper-i18n/svelte";
     import type { Writable } from "svelte/store";
     import { SKILL_NODE_ICONS } from "../config/skillNodeIcons";
     import type {

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { RootNodeIcon } from "./customIcons";
     import { triggerHaptic } from "./hapticsStore";
     import { tooltip } from "./tooltip";

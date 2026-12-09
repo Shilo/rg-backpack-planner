@@ -1,5 +1,5 @@
 import { get } from "svelte/store";
-import { t } from "svelte-whisper/svelte";
+import { t } from "whisper-i18n/svelte";
 import { compareState } from "./compareStore";
 import {
     activeTabs,

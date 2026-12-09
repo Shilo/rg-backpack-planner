@@ -3,7 +3,7 @@
     import TabBar from "./TabBar.svelte";
     import type { TabBarItem } from "./TabBar.svelte";
     import { tooltip } from "./tooltip";
-    import { t } from "svelte-whisper/svelte";
+    import { t } from "whisper-i18n/svelte";
     import { triggerHaptic } from "./hapticsStore";
     import { getKeyboardActionLabel, buildShortcutTooltip } from "./input";
 

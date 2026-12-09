@@ -6,7 +6,7 @@
 
 **Architecture:** A dedicated `src/lib/compare/` module holds comparison state (store), reference stats computation (pure helpers), the 4-column comparison table (component), and the build picker menu (component). The statistics page conditionally renders the comparison table vs the existing CodeBlockTable. Existing components get minimal additive changes (menu items calling `startCompare`). No existing stores or core components are modified.
 
-**Tech Stack:** Svelte 5, TypeScript, phosphor-svelte icons, svelte-whisper (i18n + formatNumber/formatPercent)
+**Tech Stack:** Svelte 5, TypeScript, phosphor-svelte icons, whisper-i18n (i18n + formatNumber/formatPercent)
 
 ---
 
@@ -235,7 +235,7 @@ Create `src/lib/compare/CompareTable.svelte`:
     import type { SkillId } from "../../types/tree";
     import type { Indicator } from "./compareStats";
     import { getIndicator } from "./compareStats";
-    import { formatNumber, formatPercent } from "svelte-whisper";
+    import { formatNumber, formatPercent } from "whisper-i18n";
 
     type SectionHeader = {
         text: string;
@@ -405,7 +405,7 @@ Create `src/lib/compare/CompareBuildsMenu.svelte`:
     } from "../techCrystalStore";
     import { showToast } from "../toast";
     import { openModal } from "../modalStore";
-    import { t, tr } from "svelte-whisper";
+    import { t, tr } from "whisper-i18n";
     import { TechCrystalIcon, getRecommendedBuildIcon } from "../customIcons";
     import { getDisplayPresetName } from "../i18n";
     import { truncateText } from "../stringUtil";

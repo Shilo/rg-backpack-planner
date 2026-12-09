@@ -1,4 +1,4 @@
-import { formatNumber } from "svelte-whisper/svelte";
+import { formatNumber } from "whisper-i18n/svelte";
 
 const KIB = 1024;
 const MIB = 1024 * 1024;

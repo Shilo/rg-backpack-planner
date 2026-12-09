@@ -1,5 +1,5 @@
 // Lets Node import Svelte runes modules (`*.svelte.js` / `*.svelte.ts`), such as
-// svelte-whisper, which the app's Vite plugin compiles in the browser build.
+// whisper-i18n, which the app's Vite plugin compiles in the browser build.
 // Load before the tests: `tsx --import ./test/svelteModules.ts test/index.ts`.
 import { register } from "node:module";
 
