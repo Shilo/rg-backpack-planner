@@ -12,7 +12,7 @@ import { techCrystalsOwned } from "../techCrystalStore";
 import { EXPORT_MIME } from "../buildImageExport/imageFormat";
 import { get } from "svelte/store";
 import { showToast } from "../toast";
-import { t } from "svelte-whisper";
+import { t } from "whisper-i18n/svelte";
 
 /**
  * Copies text to clipboard, with execCommand fallback.

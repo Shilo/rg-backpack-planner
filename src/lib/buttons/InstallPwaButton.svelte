@@ -97,7 +97,7 @@
     import Button from "../Button.svelte";
     import { triggerHaptic } from "../hapticsStore";
     import { getOSName } from "../systemUtil";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
 
     export let className = "";
     export let title = false;

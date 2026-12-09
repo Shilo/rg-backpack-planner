@@ -1,13 +1,9 @@
-<script module lang="ts">
-    let latestChoice = 0;
-</script>
-
 <script lang="ts">
     import { TranslateIcon, CaretDownIcon, CheckIcon } from "phosphor-svelte";
     import Button from "../Button.svelte";
     import ContextMenu from "../ContextMenu.svelte";
     import { portal } from "../portal";
-    import { t, locale, getLocale, getLocales, detectLocale, localeName, setLocale } from "svelte-whisper";
+    import { t, locale, getLocales, detectLocale, localeName, setLocale } from "whisper-i18n/svelte";
     import { FALLBACK_LOCALE } from "../i18n";
     import { showToast } from "../toast";
 
@@ -32,9 +28,9 @@
     }
 
     async function handleLanguageSelect(localeCode: string) {
-        const choice = ++latestChoice;
         isOpen = false;
-        if (!(await setLocale(localeCode)) && choice === latestChoice && getLocale() !== localeCode) {
+        // false: the language could not be loaded. A choice that a newer one overtook resolves undefined.
+        if ((await setLocale(localeCode)) === false) {
             showToast(t("settings.languageLoadFailedToast"), { tone: "negative" });
         }
     }

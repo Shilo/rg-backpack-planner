@@ -11,7 +11,7 @@
     import { activePresetName } from "./buildPresetsStore";
     import { getDisplayPresetName } from "./i18n";
     import { truncateText } from "./stringUtil";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
 
     /** Called when the compare button is clicked with the anchor position. */
     export let onCompareOpen: ((x: number, y: number) => void) | null = null;

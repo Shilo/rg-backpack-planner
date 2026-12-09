@@ -1,6 +1,6 @@
 import { writable } from "svelte/store";
 import { truncateText } from "./stringUtil";
-import { t } from "svelte-whisper";
+import { t } from "whisper-i18n/svelte";
 
 /**
  * Store that tracks the name of the currently previewed build (if any)

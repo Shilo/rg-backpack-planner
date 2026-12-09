@@ -7,7 +7,7 @@
     import type { LevelsByIndex } from "../../types/tree";
     import type { Node } from "../../types/tree";
     import type { TreeBranchKey } from "../treeLevelsStore";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import { getKeyboardActionLabel } from "../input";
 
     export let onReset: (() => void) | null = null;

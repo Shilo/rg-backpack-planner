@@ -7,7 +7,7 @@
         getPreviewTitle,
     } from "../previewBuildNameStore";
     import SideMenuSection from "../SideMenuSection.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
 
     let compareMenuOpen = false;
     let compareMenuX = 0;

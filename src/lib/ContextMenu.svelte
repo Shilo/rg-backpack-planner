@@ -21,7 +21,7 @@
 <script lang="ts">
     import { onMount, tick } from "svelte";
     import { triggerHaptic } from "./hapticsStore";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import { isKeyboardAction, onKeyDown } from "./input";
     import {
         getContextMenuAnchorHeight,

@@ -9,7 +9,7 @@
     import type { Node, LevelsByIndex } from "../types/tree";
     import type { TreeBranchKey } from "./treeLevelsStore";
     import { techCrystalsSpentByTree } from "./techCrystalStore";
-    import { formatNumber, t, locale } from "svelte-whisper";
+    import { formatNumber, t, locale } from "whisper-i18n/svelte";
 
     import { SKILL_NODE_ICONS } from "../config/skillNodeIcons";
     import type { SkillId } from "../types/tree";

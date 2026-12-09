@@ -1,6 +1,6 @@
 # Translating Backpack Planner
 
-Project rules for the locale files in this folder. The `whisper-translate` skill from svelte-whisper reads this file; follow it together with that skill's workflow (`npx svelte-whisper check`, `keys`, `apply`).
+Project rules for the locale files in this folder. The `whisper-translate` skill from whisper-i18n reads this file; follow it together with that skill's workflow (`npx whisper-i18n check`, `keys`, `apply`).
 
 `en.json` is the source of truth for keys, nesting, order, placeholders and the English copy. Every other locale mirrors it.
 

@@ -21,7 +21,7 @@
     import { openComposeScreenshot } from "../ComposeScreenshot.svelte";
     import { activePresetName } from "../buildPresetsStore";
     import type { BuildData } from "../buildData/encoder";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import { shareTooltip, type BuildSubject } from "../buildSubject";
     import { getKeyboardActionLabel } from "../input";
     import { isPreviewMode } from "../previewModeStore";

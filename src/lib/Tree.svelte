@@ -68,7 +68,7 @@
     import { guardianSkillIds } from "../config/guardianTree";
     import { vanguardSkillIds } from "../config/vanguardTree";
     import { cannonSkillIds } from "../config/cannonTree";
-    import { formatNumber, locale, t } from "svelte-whisper";
+    import { formatNumber, locale, t } from "whisper-i18n/svelte";
     import LevelUpSplash from "./LevelUpSplash.svelte";
     import { showLevelSplash } from "./showLevelSplashStore";
     import { sumDeltaCosts } from "./nodeActionPreview";

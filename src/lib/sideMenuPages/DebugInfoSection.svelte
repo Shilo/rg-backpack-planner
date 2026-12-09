@@ -1,7 +1,7 @@
 <script lang="ts">
     import { CopySimpleIcon } from "phosphor-svelte";
     import { getCurrentVersion, getStoredVersion } from "../latestUsedVersionStore";
-    import { locale, t } from "svelte-whisper";
+    import { locale, t } from "whisper-i18n/svelte";
     import { formatByteSize } from "../formatByteSize";
     import { showToast } from "../toast";
     import { triggerHaptic } from "../hapticsStore";

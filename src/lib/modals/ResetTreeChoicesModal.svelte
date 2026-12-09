@@ -5,7 +5,7 @@
     import type { ActionSheetChoice } from "../actionSheetTypes";
     import type { ResetTreeChoiceConfig } from "../modalStore";
     import type { ResetTreeChoiceId } from "../resetTreeChoiceModel";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
 
     export let title = "";
     export let sheetIcon: Component | null = null;

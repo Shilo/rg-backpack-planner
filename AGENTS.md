@@ -16,7 +16,7 @@ Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
 - `npm run dev` — Dev server
 - `npm run build` — Prod build + SPA 404 fallback
 - `npm run check` — svelte-check + tsc (no ESLint)
-- `npm test` — check + `svelte-whisper check --usage src` + curated CLI suite
+- `npm test` — check + `whisper-i18n check --usage src` + curated CLI suite
 - `npm run test:ui` — Full Playwright UI sweep (only when explicitly requested)
 - `npm run test:ui:tier` — Playwright tier UI (only when explicitly requested)
 - `npm run pwa:assets` — Regen PWA assets from `public/icon.svg`
@@ -33,17 +33,17 @@ Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
 - `npm test` mirrors to `test/index.output.log` and exits 1 if any listed suite fails.
 - When committing, use `npm test` only. Skip `test:ui*` unless requested.
 - Client-only PWA, no backend. `npm run dev` is all needed.
-- Skills in `.skills/`. Localization skills ship with svelte-whisper in `node_modules/svelte-whisper/skills/` (`whisper-setup`, `whisper-translate`, `whisper-audit`); install them for your agent with `npx skills add Shilo/svelte-whisper`.
+- Skills in `.skills/`. Localization skills ship with whisper-i18n in `node_modules/whisper-i18n/skills/` (`whisper-setup`, `whisper-translate`, `whisper-audit`); install them for your agent with `npx skills add Shilo/whisper-i18n`.
 
 ## Localization
 
-- i18n is svelte-whisper 2.1 or later (see `node_modules/svelte-whisper/llms.txt`), set up in `src/lib/i18n.ts`.
+- i18n is whisper-i18n 3.0 or later (see `node_modules/whisper-i18n/llms.txt`), set up in `src/lib/i18n.ts`. Import from `whisper-i18n/svelte`: the package root is its framework-free core and has no `t`.
 - The app's components do not use runes (`export let`, `$:`), and in those Svelte follows stores only. Put `$` in front of `t`, `locale` and the formatters: `$t("key", vars)` for text, `$locale` for the active locale (`bind:value={$locale}` or `locale.set(id)` to switch), `$formatNumber(n, options)` and `$formatPercent(x, precision)` for numbers. A bare `t()` or `formatNumber()` in a legacy component stays in the old language after a switch.
 - Svelte follows a `$` form only where it is written in the markup or the `$:` statement itself, not inside a function the component calls, and only the library's exports have one. A helper of your own (in the component or a `.ts` module) that produces text for legacy markup is handed `$t`, `$locale` or the formatter as an argument: `{formatOwned(n, $locale)}`.
 - Plain `.ts` modules and runes components use the functions: `t()`, `getLocale()`, `setLocale()`, `formatNumber()`, `formatPercent()`.
 - One sentence, one key: never join translated fragments. Use a plural group (`{ "one": …, "other": … }` selected by a numeric `count`) wherever a count is shown.
 - Format numbers in UI text with `formatNumber` / `formatPercent`, never `toLocaleString()` or `toFixed()`.
-- After changing `en.json`, translate with the `whisper-translate` skill (rules in `src/locales/TRANSLATING.md`) and confirm `npx svelte-whisper check --usage src` passes.
+- After changing `en.json`, translate with the `whisper-translate` skill (rules in `src/locales/TRANSLATING.md`) and confirm `npx whisper-i18n check --usage src` passes.
 
 ## Design
 

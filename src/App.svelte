@@ -15,7 +15,7 @@
     import type { TreeViewState } from "./lib/Tree.svelte";
     import { ensureInstallListeners } from "./lib/buttons/InstallPwaButton.svelte";
     import { isFormField, hasOnboardingOverlay } from "./lib/domUtil";
-    import { t, locale } from "svelte-whisper";
+    import { t, locale } from "whisper-i18n/svelte";
     import {
         treeLevels,
         setTreeLevels,

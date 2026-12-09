@@ -2,7 +2,7 @@
     import ContextMenu from "./ContextMenu.svelte";
     import { formatByteSize } from "./formatByteSize";
     import { portal } from "./portal";
-    import { t, locale } from "svelte-whisper";
+    import { t, locale } from "whisper-i18n/svelte";
 
     export let isOpen = false;
     export let x = 0;

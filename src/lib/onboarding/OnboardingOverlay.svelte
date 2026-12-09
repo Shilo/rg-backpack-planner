@@ -4,7 +4,7 @@
     import type { Node as NodeType, NodeIndex } from "../../types/tree";
     import { NODE_RADIUS_PX } from "../Node.svelte";
     import { TREE_ROOT_X, TREE_ROOT_Y } from "../../config/baseTree";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import {
         getCycleDirection,
         getInputLabel,

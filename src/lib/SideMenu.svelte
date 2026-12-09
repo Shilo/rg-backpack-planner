@@ -23,7 +23,7 @@
         sideMenuActiveTab,
         type SideMenuTab,
     } from "./sideMenuActiveTabStore";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import { isFormField, hasOnboardingOverlay } from "./domUtil";
     import { isComposeScreenshotOpen } from "./ComposeScreenshot.svelte";
     import { isKeyboardAction, getCycleDirection, onKeyDown } from "./input";

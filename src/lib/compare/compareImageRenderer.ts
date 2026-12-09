@@ -1,6 +1,6 @@
 import type { CompareSection } from "./compareStats";
 import { getIndicator } from "./compareStats";
-import { formatNumber, formatPercent } from "svelte-whisper";
+import { formatNumber, formatPercent } from "whisper-i18n/svelte";
 import { EXPORT_DPR, EXPORT_MIME } from "../buildImageExport/imageFormat";
 
 export type CompareImageData = {

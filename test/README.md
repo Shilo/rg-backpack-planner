@@ -6,7 +6,7 @@ Hand-written Node/TS test runners for Backpack Planner.
 
 ```bash
 npm test                         # Type checks + locale check + curated CLI suite from test/index.ts
-npx svelte-whisper check --usage src  # Locale files complete, placeholders and glossary intact, no undefined keys
+npx whisper-i18n check --usage src  # Locale files complete, placeholders and glossary intact, no undefined keys
 npx tsx --import ./test/svelteModules.ts test/index.ts   # Curated CLI test runner only (skip type checks)
 npx tsx --import ./test/svelteModules.ts test/tierLeveling.test.ts   # Tier contract CLI suite
 npx tsx --import ./test/svelteModules.ts test/tierTargetLevelFns.test.ts  # Tier math helpers
@@ -27,7 +27,7 @@ npm run test:ui:capture          # Preview-build screenshot regression suite (on
 - A final summary always prints
 - Exit code is `1` if any listed suite fails
 - Playwright UI suites run separately via `npm run test:ui:*` and are not part of `npm test`
-- `test/svelteModules.ts` lets Node import Svelte runes modules (`*.svelte.js`/`*.svelte.ts`, including svelte-whisper) by compiling them with `svelte/compiler`; pass it with `--import` when running a suite directly
+- `test/svelteModules.ts` lets Node import Svelte runes modules (`*.svelte.js`/`*.svelte.ts`, including whisper-i18n) by compiling them with `svelte/compiler`; pass it with `--import` when running a suite directly
 
 ## Tier Leveling Contract
 
@@ -72,6 +72,6 @@ Update tests when changing:
 - Data migration logic in `src/lib/migrations/`
 - Reduce motion setting or animation guard behavior
 - Controls page data, input labels, or action resolution logic
-- i18n helpers that build keys or pick sentence variants (locale files themselves are checked by `svelte-whisper check`)
+- i18n helpers that build keys or pick sentence variants (locale files themselves are checked by `whisper-i18n check`)
 
 When behavior changes intentionally, update `docs/behavior-contracts.md` and keep expectations explicit in `test/tierLeveling.shared.ts`.

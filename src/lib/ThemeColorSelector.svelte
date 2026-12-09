@@ -15,7 +15,7 @@
     import { portal } from "./portal";
     import ContextMenu from "./ContextMenu.svelte";
     import ColorPickerDialog from "./ColorPickerDialog.svelte";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
 
     export let description: string | undefined = undefined;
 

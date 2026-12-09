@@ -37,7 +37,7 @@
     import { showOnboarding } from "../onboarding/onboardingStore";
     import { showToast } from "../toast";
     import { clearAll } from "../storage";
-    import { t, formatPercent, resetLocale } from "svelte-whisper";
+    import { t, formatPercent, resetLocale } from "whisper-i18n/svelte";
     import { getKeyboardActionLabel } from "../input";
 
     export let onBack: (() => void) | null = null;

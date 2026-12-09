@@ -1,5 +1,5 @@
 import type { Component } from "svelte";
-import { formatNumber, t } from "svelte-whisper";
+import { formatNumber, t } from "whisper-i18n/svelte";
 import type { LevelsByIndex, Node } from "../types/tree";
 import {
     calculateTreeBranchTechCrystalsSpent,

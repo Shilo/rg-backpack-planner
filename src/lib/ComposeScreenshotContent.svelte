@@ -29,7 +29,7 @@
         createComposeImageFilename,
         createComposeImageFilenameSuffix,
     } from "./composeFilename";
-    import { formatNumber, t } from "svelte-whisper";
+    import { formatNumber, t } from "whisper-i18n/svelte";
     import { get } from "svelte/store";
     import { showTier, DEFAULT_SHOW_TIER } from "./showTierStore";
     import {

@@ -14,7 +14,7 @@
     import ProgressBar from "./ProgressBar.svelte";
     import Button from "./Button.svelte";
     import { TechCrystalIcon } from "./customIcons";
-    import { formatNumber, t, locale } from "svelte-whisper";
+    import { formatNumber, t, locale } from "whisper-i18n/svelte";
     import { tierSize, nextTierTargetLevel, previousTierTargetLevel } from "./tierLeveling";
     import { GLOBAL_LEVELED_LEAF_NODE_CAP } from "./globalLeafCap";
     import type {

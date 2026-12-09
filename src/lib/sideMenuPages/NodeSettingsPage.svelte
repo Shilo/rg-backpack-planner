@@ -24,7 +24,7 @@
     import { showLevelSplash } from "../showLevelSplashStore";
     import { ignoreTechCrystalBudget } from "../ignoreTechCrystalBudgetStore";
     import { showSkillName } from "../showSkillNameStore";
-    import { t } from "svelte-whisper";
+    import { t } from "whisper-i18n/svelte";
     import { getKeyboardActionLabel, touchPrimary } from "../input";
 
     export let onBack: (() => void) | null = null;
