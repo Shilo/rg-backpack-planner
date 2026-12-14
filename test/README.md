@@ -6,7 +6,7 @@ Hand-written Node/TS test runners for Backpack Planner.
 
 ```bash
 npm test                         # Type checks + locale check + curated CLI suite from test/index.ts
-npx whisper-i18n check --usage src  # Locale files complete, placeholders and glossary intact, no undefined keys
+npm run check:locales            # Locale files complete and up to date, placeholders and glossary intact, no undefined keys
 npx tsx --import ./test/svelteModules.ts test/index.ts   # Curated CLI test runner only (skip type checks)
 npx tsx --import ./test/svelteModules.ts test/tierLeveling.test.ts   # Tier contract CLI suite
 npx tsx --import ./test/svelteModules.ts test/tierTargetLevelFns.test.ts  # Tier math helpers

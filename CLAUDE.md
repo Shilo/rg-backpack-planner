@@ -16,7 +16,8 @@ Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
 - `npm run dev` — Dev server
 - `npm run build` — Prod build + SPA 404 fallback
 - `npm run check` — svelte-check + tsc (no ESLint)
-- `npm test` — check + `whisper-i18n check --usage src` + curated CLI suite
+- `npm test` — check + `npm run check:locales` + curated CLI suite
+- `npm run check:locales` — `whisper-i18n check` (locale folders and usage are set in `package.json` under `"whisper-i18n"`)
 - `npm run test:ui` — Full Playwright UI sweep (only when explicitly requested)
 - `npm run test:ui:tier` — Playwright tier UI (only when explicitly requested)
 - `npm run pwa:assets` — Regen PWA assets from `public/icon.svg`
@@ -43,7 +44,7 @@ Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
 - Plain `.ts` modules and runes components use the functions: `t()`, `getLocale()`, `setLocale()`, `formatNumber()`, `formatPercent()`.
 - One sentence, one key: never join translated fragments. Use a plural group (`{ "one": …, "other": … }` selected by a numeric `count`) wherever a count is shown.
 - Format numbers in UI text with `formatNumber` / `formatPercent`, never `toLocaleString()` or `toFixed()`.
-- After changing `en.json`, translate with the `whisper-translate` skill (rules in `src/locales/TRANSLATING.md`) and confirm `npx whisper-i18n check --usage src` passes.
+- Edit `en.json` only; the tools write the other locale files. After changing it, run `npx whisper-i18n todo`, translate what it lists following the `whisper-translate` skill (`node_modules/whisper-i18n/skills/whisper-translate/SKILL.md`) and `src/locales/TRANSLATING.md`, and apply it with `npx whisper-i18n apply <file>`. `npm run check:locales` must pass.
 
 ## Design
 

@@ -44,6 +44,11 @@
         }
     ],
     "license": "MIT",
+    "whisper-i18n": {
+        "locales": "src/locales",
+        "source": "en",
+        "usage": "src"
+    },
     "private": true,
     "type": "module",
     "scripts": {
@@ -55,7 +60,8 @@
         "test:ui:undo": "tsx test/undoRedo.ui.test.ts",
         "test:ui:tier": "tsx test/tierLeveling.ui.test.ts",
         "test:ui:capture": "tsx test/captureScreenshot.ui.test.ts",
-        "test": "npm run check && whisper-i18n check --usage src && tsx --import ./test/svelteModules.ts test/index.ts",
+        "check:locales": "whisper-i18n check",
+        "test": "npm run check && npm run check:locales && tsx --import ./test/svelteModules.ts test/index.ts",
         "pwa:assets": "node scripts/generate-pwa-icons.mjs",
         "update": "npx npm-check-updates -u --peer && npm install"
     },
