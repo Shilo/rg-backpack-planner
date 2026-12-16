@@ -193,7 +193,10 @@
         "aboutVersion": "Version",
         "aboutAuthor": "Auteur",
         "aboutSourceCode": "Code source",
-        "aboutGame": "Jeu"
+        "aboutGame": "Jeu",
+        "aboutTerms": "Conditions et confidentialité",
+        "aboutCredits": "Crédits et licences",
+        "aboutUnofficial": "Outil de fan non officiel, sans lien avec Top Games."
     },
     "contextMenu": {
         "previewBuildOptions": "Options d'aperçu du build"

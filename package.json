@@ -5,7 +5,8 @@
     "description": "Plan and share Backpack Tech builds.",
     "app": {
         "sourceUrl": "https://github.com/shilo/rg-backpack-planner",
-        "productionUrl": "https://rgbp.app"
+        "productionUrl": "https://rgbp.app",
+        "termsUrl": "https://github.com/Shilo/Shilo/blob/main/TERMS.md"
     },
     "author": {
         "name": "Shilo",
@@ -42,6 +43,7 @@
             "icon": "ShieldIcon"
         }
     ],
+    "license": "MIT",
     "private": true,
     "type": "module",
     "scripts": {

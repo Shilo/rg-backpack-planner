@@ -7,6 +7,8 @@
 [**Open the app →**](https://rgbp.app)
 Game: [Run! Goddess](https://rungoddess.topgamesinc.com)
 
+Unofficial fan tool. Not affiliated with Top Games.
+
 [**Release Notes**](RELEASE_NOTES.md)
 
 ---
@@ -93,4 +95,10 @@ Game: [Run! Goddess](https://rungoddess.topgamesinc.com)
 
 Icons from **[250 Sci-fi Flat Icons](https://katgrabowska.itch.io/250-sci-fi-flat-icons)** by [KatGrabowska](https://katgrabowska.itch.io/) (CC BY 4.0).
 
+Skill values from **[rgbackpacktree](https://github.com/mdnpascual/rgbackpacktree)** by [mdnpascual](https://github.com/mdnpascual) (MIT).
+
 Showcase video music from **[Cinematic Trailer Music - Collection](https://gregor-quendel.itch.io/cinematic-trailer-music-collection)** by [Gregor Quendel](https://gregor-quendel.itch.io/) (CC BY-NC 4.0).
+
+## License
+
+[MIT](LICENSE) for this project's own code. Game names and content belong to Top Games. The icons (CC BY 4.0) and showcase music (CC BY-NC 4.0) keep their own licenses. See the [third-party notices](public/THIRD-PARTY-NOTICES.txt) shipped with the app, and [Terms & privacy](https://github.com/Shilo/Shilo/blob/main/TERMS.md).

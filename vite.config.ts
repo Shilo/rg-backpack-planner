@@ -29,6 +29,7 @@ export default defineConfig({
                 "icon.svg",
                 "apple-touch-icon-180x180.png",
                 "og-512x512.png",
+                "THIRD-PARTY-NOTICES.txt",
             ],
             manifest: {
                 name: "Backpack Planner",

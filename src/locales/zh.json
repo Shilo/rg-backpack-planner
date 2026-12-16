@@ -193,7 +193,10 @@
         "aboutVersion": "版本",
         "aboutAuthor": "作者",
         "aboutSourceCode": "源代码",
-        "aboutGame": "游戏"
+        "aboutGame": "游戏",
+        "aboutTerms": "条款与隐私",
+        "aboutCredits": "致谢与许可",
+        "aboutUnofficial": "玩家自制的非官方工具，与 Top Games 无关。"
     },
     "contextMenu": {
         "previewBuildOptions": "预览构建选项"

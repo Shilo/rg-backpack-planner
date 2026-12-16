@@ -6,6 +6,8 @@
         GameControllerIcon,
         BookOpenTextIcon,
         InfoIcon,
+        ScalesIcon,
+        ShieldCheckIcon,
         WrenchIcon,
     } from "phosphor-svelte";
     import type { AboutScrollTarget } from "./SideMenuSettingsPage.svelte";
@@ -42,6 +44,8 @@
         | undefined;
     const gameName = packageInfo.game?.name ?? "";
     const gameUrl = packageInfo.game?.url ?? "";
+    const termsUrl = packageInfo.app.termsUrl;
+    const creditsUrl = `${import.meta.env.BASE_URL}THIRD-PARTY-NOTICES.txt`;
 
     function openUrl(url: string | undefined) {
         if (url) {
@@ -124,7 +128,21 @@
                 onClick={() => openUrl(gameUrl)}
             />
         {/if}
+        <SettingsLinkItem
+            icon={ShieldCheckIcon}
+            label={$t("settings.aboutTerms")}
+            external
+            onClick={() => openUrl(termsUrl)}
+        />
+        <SettingsLinkItem
+            icon={ScalesIcon}
+            label={$t("settings.aboutCredits")}
+            external
+            onClick={() => openUrl(creditsUrl)}
+        />
     </div>
+
+    <p class="about-unofficial">{$t("settings.aboutUnofficial")}</p>
 
     <Button
         on:click={handleTutorial}
@@ -231,6 +249,14 @@
 
     .about-links-card :global(.settings-link-item:last-child) {
         border-bottom: none;
+    }
+
+    .about-unofficial {
+        margin: 0;
+        font-size: var(--font-sm);
+        line-height: var(--leading);
+        color: var(--text-muted);
+        text-align: center;
     }
 
     .rule-row {

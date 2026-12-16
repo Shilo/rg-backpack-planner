@@ -10,15 +10,16 @@ Players of the mobile game Run! Goddess planning Backpack Tech builds. Write the
 
 ## Fixed terms
 
-`glossary/<locale>.json` holds the official in-game terminology for that locale (taken from the game client), in the same nested shape as the locale file. Those values are authoritative:
+`glossary/<locale>.json` holds the fixed wording for that locale, in the same nested shape as the locale file: official in-game terms and app phrases built on them. Those values are authoritative:
 
 - Never translate, rephrase, normalise or "improve" a glossary value. `apply` and `sync` write the glossary over anything else, and `check` fails when a glossary term was overwritten.
 - When a sentence contains a glossary term, use the glossary's wording inside your translation.
 - A locale without a glossary file has no fixed terms.
+- Take only short terms from the game, never whole sentences. Write explanations such as `trees.rules` in your own words.
 
 ## Keep as written
 
-- Brand and product names: `Backpack Planner`, `GitHub`, `HEX`, `PvE`, `PvP`, `PWA`, unless the glossary gives a localized value for that exact key (for example `app.gameName` in Japanese).
+- Brand and product names: `Backpack Planner`, `Top Games`, `GitHub`, `HEX`, `PvE`, `PvP`, `PWA`, unless the glossary gives a localized value for that exact key (for example `app.gameName` in Japanese).
 - Numeric or symbol-only values: `+1`, `+10`, `−1`, `−10`, `+100`, `https://…/#1;2;3`.
 - Values made only of placeholders, such as `{appName} {version}` or `{appName} - {gameName}`.
 - Markup inside strings, such as `<br>` and `[[Settings > Node > …]]` paths. Translate the words inside `[[…]]` so they match the translated settings labels.

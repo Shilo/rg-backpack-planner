@@ -193,7 +193,10 @@
         "aboutVersion": "Version",
         "aboutAuthor": "Author",
         "aboutSourceCode": "Source Code",
-        "aboutGame": "Game"
+        "aboutGame": "Game",
+        "aboutTerms": "Terms & privacy",
+        "aboutCredits": "Credits & licenses",
+        "aboutUnofficial": "Unofficial fan tool. Not affiliated with Top Games."
     },
     "contextMenu": {
         "previewBuildOptions": "Preview build options"
