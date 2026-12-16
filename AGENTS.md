@@ -1,6 +1,6 @@
 # Repo Guide
 
-Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
+Svelte 5 + TypeScript PWA: an unofficial build planner for the Backpack Tech trees in the mobile game Run! Goddess.
 
 ## Structure
 

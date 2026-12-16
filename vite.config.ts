@@ -34,7 +34,7 @@ export default defineConfig({
             manifest: {
                 name: "Backpack Planner",
                 short_name: "BP Planner",
-                description: "Plan and share Backpack Tech builds.",
+                description: "Plan your backpack before you spend a crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost in Tech Crystals, compare builds, and share them by link or image.",
                 start_url: ".",
                 display: "standalone",
                 background_color: THEME_BG,
