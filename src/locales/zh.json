@@ -2,7 +2,7 @@
     "app": {
         "name": "Backpack Planner",
         "gameName": "Run! Goddess",
-        "description": "规划和分享背包科技构建。",
+        "description": "先规划背包，再花水晶。手机游戏 Run! Goddess 的非官方构建规划器：升级三棵背包科技树，查看所需的科技水晶，比较构建，并通过链接或图片分享。",
         "titleWithVersion": "{appName} {version}",
         "titleFull": "{appName} - {gameName}",
         "titleFullWithVersion": "{appName} - {gameName} {version}"

@@ -2,7 +2,7 @@
 
 <img src="public/icon.svg" alt="Backpack Planner icon" width="96" />
 
-**Plan your backpack before you spend a crystal.** An unofficial build planner for the mobile game *Run! Goddess*: level its three Backpack Tech trees, see what they cost in Tech Crystals, compare builds, and share them by link or image.
+**Plan your backpack before you spend a Tech Crystal.** An unofficial build planner for the mobile game *Run! Goddess*: level its three Backpack Tech trees, see what they cost, compare builds, and share them by link or image.
 
 [**Open the app →**](https://rgbp.app)
 Game: [Run! Goddess](https://rungoddess.topgamesinc.com)

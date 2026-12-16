@@ -2,7 +2,7 @@
     "app": {
         "name": "Backpack Planner",
         "gameName": "Run! Goddess",
-        "description": "Plan and share Backpack Tech builds.",
+        "description": "Plan your backpack before you spend a crystal. An unofficial build planner for the mobile game Run! Goddess: level its three Backpack Tech trees, see what they cost in Tech Crystals, compare builds, and share them by link or image.",
         "titleWithVersion": "{appName} {version}",
         "titleFull": "{appName} - {gameName}",
         "titleFullWithVersion": "{appName} - {gameName} {version}"
