@@ -2,7 +2,7 @@
     "app": {
         "name": "Backpack Planner",
         "gameName": "Run! Goddess",
-        "description": "Planifiez votre sac à dos avant de dépenser le moindre cristal. Un planificateur de builds non officiel pour le jeu mobile Run! Goddess : améliorez ses trois arbres de Tech du Sac à dos, voyez leur coût en Cristaux Tech, comparez vos builds et partagez-les par lien ou image.",
+        "description": "Planifiez votre sac à dos avant de dépenser le moindre Cristal Tech. Un planificateur de builds non officiel pour le jeu mobile Run! Goddess : améliorez ses trois arbres de Tech du Sac à dos, voyez leur coût, comparez vos builds et partagez-les par lien ou image.",
         "titleWithVersion": "{appName} {version}",
         "titleFull": "{appName} - {gameName}",
         "titleFullWithVersion": "{appName} - {gameName} {version}"

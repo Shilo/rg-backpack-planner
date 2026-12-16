@@ -2,7 +2,7 @@
     "app": {
         "name": "Backpack Planner",
         "gameName": "走れ！女神",
-        "description": "クリスタルを使う前に、バッグをプランニング。モバイルゲーム『走れ！女神』の非公式ビルドプランナー：3つのバッグ研究ツリーを強化し、必要な研究クリスタルを確認し、ビルドを比較して、リンクや画像で共有できます。",
+        "description": "研究クリスタルを使う前に、バッグをプランニング。モバイルゲーム『走れ！女神』の非公式ビルドプランナー：3つのバッグ研究ツリーを強化し、コストを確認し、ビルドを比較して、リンクや画像で共有できます。",
         "titleWithVersion": "{appName} {version}",
         "titleFull": "{appName} - {gameName}",
         "titleFullWithVersion": "{appName} - {gameName} {version}"
