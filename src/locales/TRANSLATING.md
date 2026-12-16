@@ -1,6 +1,6 @@
 # Translating Backpack Planner
 
-Project rules for the locale files in this folder. `en.json` is the source and the only file edited by hand. After changing it: `npx whisper-i18n todo`, translate what it lists, `npx whisper-i18n apply <file>`. The steps and rules are in `node_modules/whisper-i18n/skills/whisper-translate/SKILL.md`; this file adds what is particular to this app.
+Project rules for the locale files in this folder. `en.json` is the source. After changing it: `npx whisper-i18n todo`, translate what it lists, `npx whisper-i18n apply <file>`. The steps and rules are in `node_modules/whisper-i18n/skills/whisper-translate/SKILL.md`; this file adds what is particular to this app.
 
 ## Audience and tone
 

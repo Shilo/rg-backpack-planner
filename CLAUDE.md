@@ -44,7 +44,7 @@ Svelte 5 + TypeScript PWA for planning Run! Goddess Backpack Tech builds.
 - Plain `.ts` modules and runes components use the functions: `t()`, `getLocale()`, `setLocale()`, `formatNumber()`, `formatPercent()`.
 - One sentence, one key: never join translated fragments. Use a plural group (`{ "one": …, "other": … }` selected by a numeric `count`) wherever a count is shown.
 - Format numbers in UI text with `formatNumber` / `formatPercent`, never `toLocaleString()` or `toFixed()`.
-- Edit `en.json` only; the tools write the other locale files. After changing it, run `npx whisper-i18n todo`, translate what it lists following the `whisper-translate` skill (`node_modules/whisper-i18n/skills/whisper-translate/SKILL.md`) and `src/locales/TRANSLATING.md`, and apply it with `npx whisper-i18n apply <file>`. `npm run check:locales` must pass.
+- After changing `en.json`, update the other languages with `node_modules/whisper-i18n/skills/whisper-translate/SKILL.md`; `npm run check:locales` must pass.
 
 ## Design
 
