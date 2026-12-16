@@ -15,7 +15,7 @@ Players of the mobile game Run! Goddess planning Backpack Tech builds. Write the
 - Never translate, rephrase, normalise or "improve" a glossary value. `apply` and `sync` write the glossary over anything else, and `check` fails when a glossary term was overwritten.
 - When a sentence contains a glossary term, use the glossary's wording inside your translation.
 - A locale without a glossary file has no fixed terms.
-- Take only short terms from the game, never whole sentences. Write explanations such as `trees.rules` in your own words.
+- Take only short terms from the game, never whole sentences. Write explanations such as `trees.rules` and `skillsDesc` in your own words.
 
 ## Keep as written
 

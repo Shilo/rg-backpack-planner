@@ -41,16 +41,6 @@
             "damage_reflection_chance": "ダメ反射"
         }
     },
-    "skillsDesc": {
-        "global_def": "**グローバル防御力**が乗算修正値によって増加します。",
-        "global_hp": "**グローバルHP**が乗算修正値によって増加します。",
-        "final_damage_boost": "**最終ダメージ**が最終乗算修正値によって増加します。",
-        "global_atk": "**グローバル攻撃力**が乗算修正値によって増加します。",
-        "skill_crit": "スキルが**スキルクリティカル**を発生させ、通常より高いダメージを与える確率があります。",
-        "critical_hit": "通常攻撃が**通常攻撃クリティカル**を発生させ、通常より高いダメージを与える確率があります。",
-        "skill_crit_resistance": "**スキルクリティカル**を受ける確率を減少させます。",
-        "damage_reflection_chance": "攻撃を受けた際、**ダメージ反射率**と攻撃力に基づいて攻撃者に追加ダメージを与えます。"
-    },
     "settings": {
         "ignoreTechCrystalBudget": "研究クリスタル予算を無視",
         "resetTreeDescription": "研究クリスタルを返還しレベル0に戻す",
