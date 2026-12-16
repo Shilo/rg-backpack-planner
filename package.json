@@ -81,6 +81,6 @@
     },
     "dependencies": {
         "@zumer/snapdom": "^2.1.0",
-        "whisper-i18n": "^3.1.0"
+        "whisper-i18n": "^3.1.1"
     }
 }
